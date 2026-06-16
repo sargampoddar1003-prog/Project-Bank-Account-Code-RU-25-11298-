@@ -134,6 +134,6 @@ public class bankaccountproj {
 
         } while (choice != 6);
 
-        sc.close();
+        
     }
 }
